@@ -19,10 +19,10 @@
   "devDependencies": {
     "autoprefixer": "^9.7.0",
     "cssnano": "^4.1.10",
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-postcss": "^8.0.0",
     "gulp-rename": "^1.4.0",
-    "gulp-sass": "^4.0.2"
+    "gulp-sass": "^6.0.1"
   },
   "keywords": [
     "css",
@@ -32,6 +32,6 @@
     "magic"
   ],
   "dependencies": {
-    "np": "^5.1.2"
+    "np": "^12.1.1"
   }
 }
