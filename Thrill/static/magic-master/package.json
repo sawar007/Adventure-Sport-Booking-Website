@@ -22,7 +22,7 @@
     "gulp": "^4.0.2",
     "gulp-postcss": "^8.0.0",
     "gulp-rename": "^1.4.0",
-    "gulp-sass": "^4.0.2"
+    "gulp-sass": "^6.0.1"
   },
   "keywords": [
     "css",
@@ -32,6 +32,6 @@
     "magic"
   ],
   "dependencies": {
-    "np": "^5.1.2"
+    "np": "^12.1.1"
   }
 }
