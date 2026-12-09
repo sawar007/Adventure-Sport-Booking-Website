@@ -1,13 +1,13 @@
 /**
  * Gulp
  *
- * npm install --save-dev gulp gulp-sass gulp-postcss autoprefixer gulp-rename
+ * npm install --save-dev gulp gulp-sass sass gulp-postcss postcss autoprefixer cssnano gulp-rename
  *
  * @see https://gulpjs.com/
  */
 
 const { src, dest, watch, parallel } = require('gulp');
-const sass = require('gulp-sass');
+const sass = require('gulp-sass')(require('sass'));
 const postcss = require('gulp-postcss');
 const autoprefixer = require('autoprefixer');
 const cssnano = require('cssnano');

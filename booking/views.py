@@ -2,14 +2,16 @@ from django.shortcuts import render, get_object_or_404, redirect
 from event.models import event
 from .models import booking
 from django.contrib import messages
+from django.contrib.auth.decorators import login_required
 
 
 
 
+@login_required
 def bookings(request):
     if request.method =="POST":
-        event_id = request.POST['event_id']
-        user_id = request.POST['user_id']
+        event_id = str(get_object_or_404(event, pk=request.POST['event_id']).pk)
+        user_id = request.user.id
         event_title = request.POST['event_title']
         name = request.POST['name']
         email =  request.POST['mail']
@@ -27,6 +29,7 @@ def bookings(request):
 
         messages.success(request,"You Booking has Recived")
         return redirect('/booking/'+event_id)
+    return redirect('index')
 
 
 

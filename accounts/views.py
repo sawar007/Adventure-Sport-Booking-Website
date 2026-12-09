@@ -64,5 +64,6 @@ def logout(request):
         auth.logout(request)
         messages.success(request,"You have been logged out")
         return redirect('index')
+    return redirect('index')
 
 
